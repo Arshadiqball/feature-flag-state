@@ -1,0 +1,8 @@
+{
+  "options": [
+    "on",
+    "off",
+    "staff"
+  ],
+  "chosen": "staff"
+}
